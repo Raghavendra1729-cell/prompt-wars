@@ -1,0 +1,25 @@
+{
+  "name": "prompt-wars",
+  "version": "1.0.0",
+  "description": "CLI MVP for contextual sales outreach optimization using Google Gemini.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Raghavendra1729-cell/prompt-wars.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Raghavendra1729-cell/prompt-wars/issues"
+  },
+  "homepage": "https://github.com/Raghavendra1729-cell/prompt-wars#readme",
+  "dependencies": {
+    "@google/genai": "^1.51.0",
+    "dotenv": "^17.4.2"
+  }
+}
